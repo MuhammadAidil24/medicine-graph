@@ -1,0 +1,13 @@
+{
+  "name": "medicine-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file=.env server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "neo4j-driver": "^6.3.2"
+  }
+}
